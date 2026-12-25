@@ -18,7 +18,7 @@ Rules live in three layers, and each layer holds only what the layer above canno
 | Layer | File | Holds | Changes |
 |---|---|---|---|
 | Role | `~/.claude/agents/<agent>.md` | how the role works in any repository: method, limits, report format | rarely |
-| Project | `<repo>/.claude/agent-briefs/<agent>.md` | what this role needs in this repository: the tree, check commands, rules that bite, what a finding is here | when the project changes |
+| Project | `<repo>/.claude/agent-briefs/<agent>.md` | what this role needs in this repository: the tree, check commands, rules that bite, how a finding is ranked here | when the project changes |
 | Task | the text the main session sends | this one task: goal, files or diff, what must be preserved, acceptance check | every time |
 
 The repository's `CLAUDE.md` sits across all three: every agent loads it. Subagents do not see the
@@ -47,6 +47,10 @@ Two things in the prompts are worth reading even if you write your own agents:
   that had been read and judged correct. `build-worker` runs the same list on its own diff.
 - **The report formats.** Each agent separates what it verified from what it assumes, and says what
   it did not check.
+- **Ranks by definition** in the reviewer's brief template. Blocker, Major and Minor are defined by
+  what a finding does; the project's known cases follow as examples. A list of cases alone invites
+  the reviewer to rank everything else at will. `build-worker` checks its own diff against the same
+  criteria before it hands back, so the review is spent on what the implementer could not see.
 
 ## When the main session delegates
 

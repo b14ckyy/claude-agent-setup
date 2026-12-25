@@ -50,9 +50,11 @@ repository and write it to `<repo>/.claude/agent-briefs/<agent>.md`.
   package manifests, the CI configuration, the existing `CLAUDE.md`, the contributing guide. Check
   commands come from the manifests and the CI files, and you run each one once to confirm it works
   before you write it down.
-- What you cannot verify, ask. "Rules that bite" and "What a finding is here" in particular come from
-  the user: ask which mistakes keep happening in this project and what they would refuse to merge.
-  Do not invent rules to fill the section.
+- What you cannot verify, ask. "Rules that bite" and the examples under "How a finding is ranked" in
+  particular come from the user: ask which mistakes keep happening in this project and what they would
+  refuse to merge. Do not invent rules to fill the section.
+- The rank criteria in the reviewer brief are general and stay. Ask the user only whether one cannot
+  occur in their project and whether one is missing, and what "outside itself" means there.
 - A section that has nothing for this project is deleted, not left with a placeholder.
 - Keep each file to about one screen page. `example/` shows the level of detail.
 - Do not copy anything from `example/`; that project is invented.

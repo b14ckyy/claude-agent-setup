@@ -41,6 +41,13 @@ to check: the shared component to use, the forbidden construct, the invariant th
 - **<topic>**: <rule>.
 - **<topic>**: <rule>.
 
+## Before handing back
+
+Read "How a finding is ranked" in `.claude/agent-briefs/pr-reviewer.md` and check your own diff against
+every Blocker and Major criterion, and its comment lines against the comment rule that brief names.
+Report per criterion: checked / found and fixed / found and left (with the reason). The review that
+follows is for what you could not see, not for what these lists already name.
+
 ## Report
 
 Files changed with `path:line` per hunk; each check command and its real outcome; anything you saw but
