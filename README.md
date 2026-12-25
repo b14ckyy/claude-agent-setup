@@ -64,8 +64,10 @@ keeps it focused. In the project this comes from, a broad review task cost 47 to
 one-line fix, a task with five questions 12 to 18.
 
 The questions set the focus. They do not replace the reviewer's own list, which always covers
-everything the diff touches. `claude-md/project-agents.md` has the wording for a project `CLAUDE.md`,
-and `example/task-texts.md` shows three task texts.
+everything the diff touches, and the surroundings stay part of it: the comments of each piece the
+diff touches, and what the changed code calls or is called by, one level out.
+`claude-md/project-agents.md` has the wording for a project `CLAUDE.md`, and `example/task-texts.md`
+shows three task texts.
 
 ## Install
 

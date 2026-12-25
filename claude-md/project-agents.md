@@ -14,3 +14,4 @@
   - what is out of scope: areas the diff does not touch, and what has been checked already;
   - whether to build or run tests (normally not).
 - The questions set the focus. They do not replace the agent's own scope and defeat pass, which always cover everything the diff touches.
+- The surroundings stay part of every review: the comments of each piece the diff touches, and the functions the changed code calls or is called by, one level out. Not further.
